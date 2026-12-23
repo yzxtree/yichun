@@ -1,0 +1,471 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="宜春旅游总览：走进月亮之都、禅宗圣地、温泉之乡，发现明月山、温汤温泉、明月千古情与赣西美食民俗。">
+  <meta name="theme-color" content="#173c33">
+  <title>宜春 · 山水有约｜家乡旅游总览</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/carousel.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="宜春·山水有约 首页">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <rect width="48" height="48" fill="#1f5b4a"/>
+            <circle cx="34" cy="14" r="6.2" fill="#ead8b2" opacity=".96"/>
+            <path d="M1 39 13.5 21 21 30 27.5 23 40 39Z" fill="#f7f3e5" opacity=".95"/>
+            <path d="M6 41c9-6 27-6 36 0" fill="none" stroke="#9db8a7" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>宜春</strong>
+          <small>山水有约 · YICHUN</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="主导航" data-nav>
+        <ul class="primary-nav__list">
+          <li><a class="nav-link" href="index.html" aria-current="page">首页</a></li>
+          <li><a class="nav-link" href="scenery.html">景点介绍</a></li>
+          <li><a class="nav-link" href="food.html">美食民俗</a></li>
+          <li><a class="nav-link" href="message.html">留言联系</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-controls="primary-nav" aria-expanded="false" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-backdrop" data-nav-backdrop></div>
+
+  <main id="main">
+    <!-- 首页轮播 -->
+    <section class="hero" aria-label="宜春旅游总览">
+      <h1 class="sr-only">宜春旅游总览——月亮之都、禅宗圣地、温泉之乡</h1>
+
+      <div class="carousel" data-carousel aria-roledescription="轮播图" aria-label="宜春景点风景">
+        <div class="carousel__slides">
+          <!-- 第 1 张 -->
+          <article class="slide is-active" data-slide role="group" aria-roledescription="幻灯片" aria-label="1 / 4：明月山云海">
+            <div class="slide__media">
+              <img src="assets/img/mingyue-road.jpg" alt="明月山山间云海翻涌，远处山峰在云雾中若隐若现" fetchpriority="high">
+            </div>
+            <div class="container slide__inner">
+              <div class="slide__copy">
+                <p class="hero-eyebrow">江西 · 宜春 / 月亮之都</p>
+                <h2 class="hero-title"><span>山水有约</span><em>宜春相见</em></h2>
+                <p class="hero-desc">一座以“春”为名的城市，藏着云海、飞瀑、古寺与暖泉。放慢脚步，在赣西的山水之间，遇见属于你的春日。</p>
+                <div class="hero-actions">
+                  <a class="btn btn--light" href="scenery.html">探索景点 <span class="btn__arrow" aria-hidden="true">→</span></a>
+                  <a class="btn btn--ghost-light" href="food.html">品味宜春</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 第 2 张 -->
+          <article class="slide" data-slide role="group" aria-roledescription="幻灯片" aria-label="2 / 4：明月山青云栈道" aria-hidden="true">
+            <div class="slide__media">
+              <img src="assets/img/mingyue-cloud.jpg" alt="明月山青云栈道贴着陡峭崖壁延伸，山间云雾缭绕" decoding="async">
+            </div>
+            <div class="container slide__inner">
+              <div class="slide__copy">
+                <p class="hero-eyebrow">明月山 · 青云栈道</p>
+                <h2 class="hero-title"><span>云端之上</span><em>步步生景</em></h2>
+                <p class="hero-desc">栈道悬于崖壁，脚下是深谷，身侧是流云。行走其间，像把整座山的气息都收进了衣襟。</p>
+                <div class="hero-actions">
+                  <a class="btn btn--light" href="scenery.html#mingyue">走进明月山 <span class="btn__arrow" aria-hidden="true">→</span></a>
+                  <a class="btn btn--ghost-light" href="index.html#route">查看三日路线</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 第 3 张 -->
+          <article class="slide" data-slide role="group" aria-roledescription="幻灯片" aria-label="3 / 4：明月山云谷飞瀑" aria-hidden="true">
+            <div class="slide__media">
+              <img src="assets/img/mingyue-waterfall.jpg" alt="明月山云谷飞瀑从青翠山谷间倾泻而下，水雾弥漫" decoding="async">
+            </div>
+            <div class="container slide__inner">
+              <div class="slide__copy">
+                <p class="hero-eyebrow">明月山 · 云谷飞瀑</p>
+                <h2 class="hero-title"><span>飞瀑入谷</span><em>清凉成诗</em></h2>
+                <p class="hero-desc">山雨过后，飞瀑从高处跌落，水声撞在岩石上，化成夏天最清凉的回响。</p>
+                <div class="hero-actions">
+                  <a class="btn btn--light" href="scenery.html#mingyue">发现山水秘境 <span class="btn__arrow" aria-hidden="true">→</span></a>
+                  <a class="btn btn--ghost-light" href="food.html">寻味山野</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 第 4 张 -->
+          <article class="slide" data-slide role="group" aria-roledescription="幻灯片" aria-label="4 / 4：温汤古镇夜色" aria-hidden="true">
+            <div class="slide__media">
+              <img src="assets/img/wentang-night.jpg" alt="温汤镇夜色温柔，古井泉街的灯光倒映在水面上" decoding="async">
+            </div>
+            <div class="container slide__inner">
+              <div class="slide__copy">
+                <p class="hero-eyebrow">温汤镇 · 富硒温泉</p>
+                <h2 class="hero-title"><span>一泓暖泉</span><em>慢煮时光</em></h2>
+                <p class="hero-desc">暮色落下，古井泉街亮起灯火。泡一场千年温泉，把旅途的疲惫交给氤氲水汽。</p>
+                <div class="hero-actions">
+                  <a class="btn btn--light" href="scenery.html#wentang">泡一泡温汤 <span class="btn__arrow" aria-hidden="true">→</span></a>
+                  <a class="btn btn--ghost-light" href="message.html">给宜春留言</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 轮播控制条 -->
+        <div class="container carousel__bar">
+          <div class="carousel__meta">
+            <div class="carousel__count" aria-hidden="true">
+              <strong data-carousel-current>01</strong><span>/ 04</span>
+            </div>
+            <div class="carousel__dots" aria-label="选择轮播幻灯片">
+              <button class="carousel__dot" type="button" aria-label="查看第 1 张：明月山云海" aria-current="true" data-carousel-dot="0"></button>
+              <button class="carousel__dot" type="button" aria-label="查看第 2 张：青云栈道" data-carousel-dot="1"></button>
+              <button class="carousel__dot" type="button" aria-label="查看第 3 张：云谷飞瀑" data-carousel-dot="2"></button>
+              <button class="carousel__dot" type="button" aria-label="查看第 4 张：温汤夜色" data-carousel-dot="3"></button>
+            </div>
+          </div>
+
+          <div class="carousel__actions">
+            <button class="carousel__toggle" type="button" aria-label="暂停自动轮播" aria-pressed="false" data-carousel-toggle>
+              <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.2" height="14" rx="1" fill="currentColor"/><rect x="13.8" y="5" width="3.2" height="14" rx="1" fill="currentColor"/></svg>
+              <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5Z" fill="currentColor"/></svg>
+            </button>
+            <button class="carousel__arrow" type="button" aria-label="上一张幻灯片" data-carousel-prev>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5 7.5 12l7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="carousel__arrow" type="button" aria-label="下一张幻灯片" data-carousel-next>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="sr-only" aria-live="polite" data-carousel-status>第 1 张，共 4 张：明月山云海</p>
+      </div>
+    </section>
+
+    <!-- 家乡总览 -->
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-copy reveal">
+            <span class="eyebrow">Welcome to Yichun</span>
+            <h2 class="section-title" id="overview-title">一座叫“春”的城市，<br><em>把日子过成山水</em></h2>
+            <p class="lead">宜春，古称袁州，地处江西省西北部。城侧有泉，莹媚如春，饮之宜人，因而得名“宜春”。</p>
+            <p>这里有国家5A级旅游景区明月山，有八百年古井滋养的温汤温泉，也有“一花开五叶”的禅宗文脉。山、泉、禅、月，构成了这座赣西城市最动人的气质。</p>
+            <p>清晨，一碗扎粉唤醒街巷；午后，云雾漫过栈道与古寺；入夜，温汤的泉水仍冒着热气。宜春不催促旅人，它只把四季摊开，等你慢慢走近。</p>
+
+            <blockquote class="intro-quote">
+              <p>“城侧有泉，莹媚如春，饮之宜人。”</p>
+              <cite>—— 宜春得名之说</cite>
+            </blockquote>
+
+            <div class="intro-tags" aria-label="宜春城市名片">
+              <span class="tag-pill">月亮之都</span>
+              <span class="tag-pill">禅宗圣地</span>
+              <span class="tag-pill">温泉之乡</span>
+              <span class="tag-pill">赣西烟火</span>
+            </div>
+
+            <div class="intro-actions">
+              <a class="btn btn--primary" href="scenery.html">开始探索 <span class="btn__arrow" aria-hidden="true">→</span></a>
+              <a class="line-link" href="message.html">写下你的旅行心愿</a>
+            </div>
+          </div>
+
+          <div class="intro-media reveal" data-delay="1">
+            <div class="intro-media__frame">
+              <img src="assets/img/xieping-terrace.jpg" alt="宜春山间梯田层层叠叠，云雾从远处山谷升起" decoding="async">
+            </div>
+            <div class="intro-media__badge" aria-hidden="true">
+              <strong>2200<small>+</small></strong>
+              <span>年建城史<br>山水与人文在此相逢</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats reveal" aria-label="宜春旅行关键数据">
+          <div class="stat">
+            <strong>1735.6<small>m</small></strong>
+            <span>明月山主峰海拔<br>云海与日出在此相遇</span>
+          </div>
+          <div class="stat">
+            <strong>68–72<small>℃</small></strong>
+            <span>温汤富硒泉水常年水温<br>可浴可饮，四季皆宜</span>
+          </div>
+          <div class="stat">
+            <strong>800<small>+ 年</small></strong>
+            <span>温汤古井岁月<br>一眼暖泉，流淌至今</span>
+          </div>
+          <div class="stat">
+            <strong>1<small>座</small></strong>
+            <span>国家5A级旅游景区<br>明月山，值得专程而来</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 热门景点 -->
+    <section class="section section--mist" id="spots" aria-labelledby="spots-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Must-see Destinations</span>
+            <h2 class="section-title" id="spots-title">四张名片，<em>打开宜春</em></h2>
+            <p class="section-lead">从云端栈道到千年古井，从月下禅寺到山水实景演出，每一处都值得你为它停留。</p>
+          </div>
+          <div class="section-head__aside">
+            <p>第一次来宜春，不必赶路。选一处山、泡一池泉、听一段禅，旅程便有了形状。</p>
+            <a class="line-link" href="scenery.html" style="margin-top:14px">查看全部景点 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="spot-grid">
+          <a class="spot-card reveal" href="scenery.html#mingyue">
+            <img src="assets/img/mingyue-road.jpg" alt="明月山云海与层叠山峰" decoding="async">
+            <div class="spot-card__body">
+              <span class="spot-card__index">01 / 国家5A级景区</span>
+              <h3>明月山</h3>
+              <p>云谷飞瀑、青云栈道、月亮湖与山巅云海，把“月亮之都”的浪漫写进每一寸山水。</p>
+              <span class="spot-card__more">查看景点详情 <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="spot-card reveal" href="scenery.html#wentang" data-delay="1">
+            <img src="assets/img/wentang-night.jpg" alt="温汤镇古井泉街夜景" decoding="async">
+            <div class="spot-card__body">
+              <span class="spot-card__index">02 / 温泉康养</span>
+              <h3>温汤温泉</h3>
+              <span class="spot-card__more">查看景点详情 <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="spot-card reveal" href="scenery.html#qianqing" data-delay="2">
+            <img src="assets/img/mingyue-qianqing.jpg" alt="明月千古情夜间演出与灯光" decoding="async">
+            <div class="spot-card__body">
+              <span class="spot-card__index">03 / 夜间演出</span>
+              <h3>明月千古情</h3>
+              <span class="spot-card__more">查看景点详情 <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="spot-card reveal" href="scenery.html#yangshan" data-delay="3">
+            <img src="assets/img/chan-temple.jpg" alt="群山与雾气环绕的仰山栖隐禅寺" decoding="async">
+            <div class="spot-card__body">
+              <span class="spot-card__index">04 / 禅宗祖庭</span>
+              <h3>仰山栖隐禅寺</h3>
+              <span class="spot-card__more">查看景点详情 <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 四时之景 -->
+    <section class="section" id="seasons" aria-labelledby="seasons-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Four Seasons</span>
+          <h2 class="section-title" id="seasons-title">四时之景，<em>各有来信</em></h2>
+          <p class="section-lead">春有山花，夏有飞瀑，秋有梯田，冬有雾凇。宜春的四季，从不让人空手而归。</p>
+        </div>
+
+        <div class="season-grid">
+          <article class="season-card reveal">
+            <img src="assets/img/spring-blossom.jpg" alt="春日山野间盛开的粉色山花" decoding="async">
+            <div class="season-card__body">
+              <span>SPRING · 春</span>
+              <h3>山花与新茶</h3>
+              <p>三月山花烂漫，茶园吐绿，适合登高踏青。</p>
+            </div>
+          </article>
+          <article class="season-card reveal" data-delay="1">
+            <img src="assets/img/mingyue-waterfall.jpg" alt="夏日云谷飞瀑从山间倾泻而下" decoding="async">
+            <div class="season-card__body">
+              <span>SUMMER · 夏</span>
+              <h3>飞瀑与云海</h3>
+              <p>雨水丰沛，飞瀑最有气势，山中清凉宜人。</p>
+            </div>
+          </article>
+          <article class="season-card reveal" data-delay="2">
+            <img src="assets/img/xieping-terrace.jpg" alt="秋日梯田与山间村落" decoding="async">
+            <div class="season-card__body">
+              <span>AUTUMN · 秋</span>
+              <h3>梯田与古村</h3>
+              <p>稻浪金黄，古村安静，是慢游的好时节。</p>
+            </div>
+          </article>
+          <article class="season-card reveal" data-delay="3">
+            <img src="assets/img/mingyue-snow.jpg" alt="冬日明月山雪后栈道与亭台" decoding="async">
+            <div class="season-card__body">
+              <span>WINTER · 冬</span>
+              <h3>雾凇与暖泉</h3>
+              <p>山上有冰雪，山下有温泉，冷与暖都很分明。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三日路线 -->
+    <section class="section section--cream" id="route" aria-labelledby="route-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">3 Days in Yichun</span>
+            <h2 class="section-title" id="route-title">三天两晚，<em>慢游宜春</em></h2>
+            <p class="section-lead">不赶景点，不追打卡。把时间留给山风、泉水、灯光和一顿热饭。</p>
+          </div>
+          <div class="section-head__aside">
+            <a class="line-link" href="scenery.html">先看看每个景点 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="route-grid">
+          <article class="route-card reveal">
+            <div class="route-card__day">
+              <span class="route-card__dot">01</span>
+              <div>
+                <span>Day One</span>
+                <h3>抵达 · 把心放慢</h3>
+              </div>
+            </div>
+            <p>抵达宜春，前往温汤镇入住。下午在泉街散步，傍晚泡一场富硒温泉，夜里看灯火映水。</p>
+            <ul class="route-card__list">
+              <li>古井泉街 · 温泉体验</li>
+              <li>温汤夜色 · 当地晚餐</li>
+            </ul>
+          </article>
+
+          <article class="route-card reveal" data-delay="1">
+            <div class="route-card__day">
+              <span class="route-card__dot">02</span>
+              <div>
+                <span>Day Two</span>
+                <h3>明月山 · 云端一整天</h3>
+              </div>
+            </div>
+            <p>乘缆车上山，依次游览月亮湖、青云栈道与云谷飞瀑。天气晴好时，别错过山巅的云海。</p>
+            <ul class="route-card__list">
+              <li>月亮湖 · 青云栈道</li>
+              <li>云谷飞瀑 · 晚间演出</li>
+            </ul>
+          </article>
+
+          <article class="route-card reveal" data-delay="2">
+            <div class="route-card__day">
+              <span class="route-card__dot">03</span>
+              <div>
+                <span>Day Three</span>
+                <h3>禅寺 · 古村收尾</h3>
+              </div>
+            </div>
+            <p>清晨去仰山栖隐禅寺，听一段山间钟声；午后到南惹古村走走，吃一碗农家饭，带着山野气息返程。</p>
+            <ul class="route-card__list">
+              <li>仰山栖隐禅寺 · 禅意时光</li>
+              <li>南惹古村 · 农家午餐</li>
+            </ul>
+          </article>
+        </div>
+        <p class="route-note reveal">行程为编辑推荐，可根据天气、体力和景区开放情况灵活调整。</p>
+      </div>
+    </section>
+
+    <!-- 行动横幅 -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <img src="assets/img/mingyue-night.jpg" alt="" aria-hidden="true" decoding="async">
+      <div class="container">
+        <div class="cta-band__inner reveal">
+          <span class="eyebrow">Your Yichun Moment</span>
+          <h2 id="cta-title">把假期，<br>交给山水。</h2>
+          <p>如果你也喜欢有山、有水、有烟火的地方，不妨把下一站，留给宜春。</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--light" href="scenery.html">查看景点攻略 <span class="btn__arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost-light" href="message.html">留下旅行问题</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="宜春·山水有约 首页">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="img">
+                <rect width="48" height="48" fill="#1f5b4a"/>
+                <circle cx="34" cy="14" r="6.2" fill="#ead8b2" opacity=".96"/>
+                <path d="M1 39 13.5 21 21 30 27.5 23 40 39Z" fill="#f7f3e5" opacity=".95"/>
+                <path d="M6 41c9-6 27-6 36 0" fill="none" stroke="#9db8a7" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <strong>宜春</strong>
+              <small>山水有约 · YICHUN</small>
+            </span>
+          </a>
+          <p>以山水为请柬，以烟火为回信。这里是宜春，一座来了就不想匆匆离开的城市。</p>
+          <div class="footer-tags" aria-label="宜春城市标签">
+            <span>月亮之都</span>
+            <span>禅宗圣地</span>
+            <span>温泉之乡</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>浏览页面</h3>
+          <ul>
+            <li><a href="index.html">家乡总览</a></li>
+            <li><a href="scenery.html">景点介绍</a></li>
+            <li><a href="food.html">美食民俗</a></li>
+            <li><a href="message.html">留言联系</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>旅行灵感</h3>
+          <ul>
+            <li><a href="scenery.html#mingyue">明月山云海</a></li>
+            <li><a href="scenery.html#wentang">温汤富硒泉</a></li>
+            <li><a href="scenery.html#yangshan">仰山禅意</a></li>
+            <li><a href="index.html#route">三日慢游路线</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>联系与咨询</h3>
+          <ul>
+            <li><a href="message.html">在线留言</a></li>
+            <li><a href="tel:07953516666">0795-3516666</a></li>
+            <li><p>江西省宜春市袁州区<br>（课程作业示例地址）</p></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 宜春 · 山水有约｜本站为《网页设计与制作》课程作业，非官方旅游网站。景点图片来自明月山旅游官方网站，民俗图片来自 Wikimedia Commons，仅作教学展示。</p>
+        <p><a href="index.html">返回首页</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
